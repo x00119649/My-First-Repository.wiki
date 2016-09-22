@@ -1,7 +1,7 @@
 ![Picture of software testing](http://www.testingsoft.com/wp-content/uploads/2014/08/LOGO.png) 
-
+___
 # Articulate the concept of quality in software
-
+___
 ### The official definition of quality as given by ISO 8402/ISO 9000:
 
 **"Quality is the totality of features and characteristics of
